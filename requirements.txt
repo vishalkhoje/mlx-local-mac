@@ -1,0 +1,4 @@
+mlx-lm
+langgraph
+requests
+rich
